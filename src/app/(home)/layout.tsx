@@ -2,9 +2,11 @@ interface LayoutProps {
     children: React.ReactNode;
 };
 
-const layout = () => {
+const layout = ({ children }: LayoutProps) => {
     return (
-        <div>layout</div>
+        <div>
+            {children}
+        </div>
     )
 }
 
